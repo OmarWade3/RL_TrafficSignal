@@ -6,3 +6,4 @@ Reference: issue number, PR number or commit hash.
 
 | Date | Type | Reference | What I did |
 | --- | --- | --- | --- |
+| 2026-12-15 | code | #1 | Implemented JunctionEnv in sim/env.py (arrivals, departures, clearance, queue cap, metrics) |
