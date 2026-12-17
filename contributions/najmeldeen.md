@@ -6,3 +6,4 @@ Reference: issue number, PR number or commit hash.
 
 | Date | Type | Reference | What I did |
 | --- | --- | --- | --- |
+| 2026-12-17 | code | #5 | Implemented safety layer and run plot script |
