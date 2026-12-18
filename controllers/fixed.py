@@ -1,7 +1,7 @@
 """FIXED-TIME CONTROLLER - OWNER: Sai.
 
-Currently a placeholder that never switches. Replace the body of `act`
-(see docs/SPEC.md section 5.1 and tests/test_fixed.py).
+Switches phase every `green_time` seconds and ignores everything else
+(see docs/SPEC.md section 5.1).
 """
 from __future__ import annotations
 
@@ -17,5 +17,4 @@ class FixedTimeController(Controller):
         self.green_time = green_time
 
     def act(self, state: State) -> int:
-        # TODO (Sai): implement the rule from docs/SPEC.md section 5.1
-        return 0
+        return 1 if state.phase_time >= self.green_time else 0
