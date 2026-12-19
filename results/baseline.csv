@@ -1,7 +1,0 @@
-controller,scenario,seed,avg_wait,max_wait,max_wait_N,max_wait_S,max_wait_E,max_wait_W,throughput,switches,dropped,arrived,safety_overrides
-fixed,asymmetric,0,19.874566473988438,79,79,64,34,33,1720,119,0,1730,0
-fixed,asymmetric,1,17.689415847310585,70,55,70,34,33,1707,119,0,1729,0
-fixed,asymmetric,2,16.69226260257913,56,55,56,34,35,1688,119,0,1706,0
-fixed,normal,0,11.737134909596662,35,33,34,35,34,1431,119,0,1438,0
-fixed,normal,1,11.825752274317704,35,33,35,34,33,1421,119,0,1429,0
-fixed,normal,2,11.296842105263158,35,33,34,34,35,1416,119,0,1425,0
