@@ -1,0 +1,7 @@
+controller,scenario,seed,avg_wait,max_wait,max_wait_N,max_wait_S,max_wait_E,max_wait_W,throughput,switches,dropped,arrived,safety_overrides
+qlearning,asymmetric,0,20.894219653179192,72,72,66,14,23,1723,345,0,1730,346
+qlearning,asymmetric,1,19.26604973973395,73,56,73,27,23,1710,345,0,1729,348
+qlearning,asymmetric,2,19.750879249706916,73,57,73,20,22,1690,350,0,1706,351
+qlearning,normal,0,6.336578581363004,26,18,26,25,22,1437,359,0,1438,361
+qlearning,normal,1,6.0454863540937716,25,25,24,20,23,1426,359,0,1429,361
+qlearning,normal,2,6.64140350877193,29,26,29,18,23,1420,359,0,1425,361

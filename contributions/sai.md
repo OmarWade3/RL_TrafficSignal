@@ -9,3 +9,4 @@ Reference: issue number, PR number or commit hash.
 | 2026-12-18 | code | #7 | Implemented the fixed-time controller (controllers/fixed.py) |
 | 2026-12-18 | code | #7 | Implemented summary statistics and CSV writing (eval/metrics.py) |
 | 2026-12-18 | code | #7 | Implemented the evaluation command line (eval/run.py) |
+| 2026-12-19 | documentation | a8e60b0 | Generated fixed-time baseline CSVs and summary |

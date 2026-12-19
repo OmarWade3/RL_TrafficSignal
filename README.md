@@ -78,6 +78,17 @@ python -m scripts.plot_run --controller fixed --scenario normal --seed 0 --out r
 | `normal` | 350 | 350 | 350 | 350 | Balanced demand |
 | `asymmetric` | 700 | 700 | 150 | 150 | A busy main road and a quiet side road |
 
+## Results (proof of concept)
+
+| Controller | Scenario | Average wait mean (s) | Average wait std (s) | Maximum wait mean (s) | Throughput mean |
+| --- | --- | ---: | ---: | ---: | ---: |
+| fixed | asymmetric | 18.0854 | 1.6277 | 68.3333 | 1705.0000 |
+| fixed | normal | 11.6199 | 0.2833 | 35.0000 | 1422.6667 |
+| qlearning | asymmetric | 19.9704 | 0.8360 | 72.6667 | 1707.6667 |
+| qlearning | normal | 6.3412 | 0.2980 | 26.6667 | 1427.6667 |
+
+Across 200 training episodes, mean wait averaged 8.99 seconds over the first 10 episodes and 6.42 seconds over the last 10. Across three evaluation seeds, Q-learning reduced average wait in the normal scenario compared with fixed-time, but had slightly higher average wait in the asymmetric scenario.
+
 ## Limitations
 
 One isolated junction, one lane per approach, no turning movements, no pedestrians, and synthetic arrivals.

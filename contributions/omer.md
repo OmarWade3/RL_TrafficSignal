@@ -8,3 +8,5 @@ Reference: issue number, PR number or commit hash.
 | --- | --- | --- | --- |
 | 2026-12-15 | code | #2 | Implemented Q-learning discretisation, controller, and training script |
 | 2026-12-15 | review | #3 | Reviewed Saleh's simulator pull request |
+| 2026-12-19 | code | a8e60b0 | Trained Q-learning and generated the Q-table, training outputs, and evaluation results |
+| 2026-12-19 | test | 40a1a05 | Ran the full unit and integration test suites for the proof-of-concept results |
