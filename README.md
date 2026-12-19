@@ -36,7 +36,6 @@ The complete rules of the simulator, all interfaces and all file formats are in
 | `results/` | Generated results (CSV files, Q-table, plots) |
 | `contributions/` | One contribution log per member |
 | `docs/` | Specification |
-| `viz/` | Optional visual viewer (local only, see below) |
 
 ## Setup
 
@@ -71,28 +70,6 @@ python -m eval.run --controller qlearning --qtable results/qtable_normal.npy --s
 # plot queue lengths and signal phase of one episode
 python -m scripts.plot_run --controller fixed --scenario normal --seed 0 --out results/run_fixed_normal_0.png
 ```
-
-## Visual viewer (optional, local)
-
-The `viz/` folder holds a browser view of the junction. It shows the queued cars, the signal lights and
-where the safety layer overrides a controller, side by side for each controller. It also shows the
-Q-learning agent's state, Q-values and learned policy, and its training curve. Nothing else in the
-project depends on it, and deleting `viz/` removes it completely.
-
-```bash
-# 1. (once) train an agent into viz/output so results/ stays untouched
-python -m rl.train --scenario normal --episodes 200 --out viz/output/qtable_normal.npy \
-    --curve viz/output/learning_curve_normal.png --log viz/output/training_log_normal.csv
-
-# 2. record episodes for the viewer (add --also-no-safety to compare runs without the safety layer)
-python -m viz.export --qtable viz/output/qtable_normal.npy \
-    --training-log viz/output/training_log_normal.csv --also-no-safety
-
-# 3. open viz/index.html in a browser (no server needed)
-```
-
-Re-run step 2 after changing the code, then reload the page. `python -m viz.export --help` lists the
-options. More detail is in [`viz/README.md`](viz/README.md).
 
 ## Scenarios
 
