@@ -28,6 +28,11 @@ METRICS = [
 ]
 LABELS = ("fixed", "agent_A", "agent_B", "agent_C")
 SCENARIOS = ("normal", "asymmetric")
+AGENT_RUNS = (
+    ("agent_A", "normal", "qtable_normal.npy"),
+    ("agent_B", "asymmetric", "qtable_asymmetric.npy"),
+    ("agent_C", "mixed", "qtable_mixed.npy"),
+)
 
 
 def call_module(module: str, args: list[str]) -> None:
@@ -227,11 +232,7 @@ def main(argv=None) -> int:
         return 0
 
     training_times = []
-    runs = [
-        ("agent_A", "normal", "qtable_normal.npy"),
-        ("agent_B", "asymmetric", "qtable_asymmetric.npy"),
-        ("agent_C", "mixed", "qtable_mixed.npy"),
-    ]
+    runs = AGENT_RUNS
     for label, scenario, qtable in runs:
         seconds = train(label, scenario, qtable)
         training_times.append({
