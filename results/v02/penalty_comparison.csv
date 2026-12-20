@@ -1,0 +1,7 @@
+switch_penalty,scenario,n_seeds,avg_wait_mean,avg_wait_std,switches_mean,switches_std,safety_overrides_mean,safety_overrides_std,blocked_switches_mean,blocked_switches_std,forced_switches_mean,forced_switches_std
+0,normal,30,6.3099,0.2154,359.0,0.0,361.0,0.0,361.0,0.0,0.0,0.0
+0,asymmetric,30,37.2409,13.7728,359.0,0.0,361.0,0.0,361.0,0.0,0.0,0.0
+10,normal,30,6.3057,0.2078,358.9333,0.2537,360.5667,0.504,360.5667,0.504,0.0,0.0
+10,asymmetric,30,37.2409,13.7728,359.0,0.0,361.0,0.0,361.0,0.0,0.0,0.0
+20,normal,30,6.3057,0.2078,358.9333,0.2537,360.5667,0.504,360.5667,0.504,0.0,0.0
+20,asymmetric,30,37.2409,13.7728,359.0,0.0,361.0,0.0,361.0,0.0,0.0,0.0
