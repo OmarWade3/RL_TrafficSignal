@@ -1,0 +1,7 @@
+run,scenario,episodes,seed_start,seed_end,switch_penalty,seconds
+agent_A,normal,200,1000,1199,0,8.198
+agent_B,asymmetric,200,1000,1199,0,8.061
+agent_C,mixed,200,1000,1199,0,8.185
+penalty_0,mixed,200,1000,1199,0,8.504
+penalty_10,mixed,200,1000,1199,10,10.185
+penalty_20,mixed,200,1000,1199,20,8.894

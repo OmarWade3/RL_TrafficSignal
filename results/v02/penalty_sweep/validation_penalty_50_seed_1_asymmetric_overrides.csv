@@ -1,0 +1,11 @@
+controller,scenario,seed,blocked_switches,forced_switches
+qlearning,asymmetric,2000,161,5
+qlearning,asymmetric,2001,151,11
+qlearning,asymmetric,2002,154,11
+qlearning,asymmetric,2003,160,10
+qlearning,asymmetric,2004,162,8
+qlearning,asymmetric,2005,156,11
+qlearning,asymmetric,2006,154,11
+qlearning,asymmetric,2007,170,4
+qlearning,asymmetric,2008,162,8
+qlearning,asymmetric,2009,148,14

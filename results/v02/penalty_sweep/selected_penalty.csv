@@ -1,0 +1,2 @@
+selection_metric,selected_switch_penalty,training_seeds,validation_seeds
+equal weight mean avg_wait across normal and asymmetric validation rows,75,"0,1,2",2000-2009

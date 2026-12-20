@@ -24,6 +24,7 @@ from sim.scenarios import SCENARIOS
 
 CONTROLLERS = ("fixed", "actuated", "qlearning")
 ALL_SCENARIOS = ("asymmetric", "normal")
+OVERRIDE_COUNT_COLUMNS = ["controller", "scenario", "seed", "blocked_switches", "forced_switches"]
 
 
 def parse_seeds(text: str) -> list:
@@ -97,6 +98,8 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--qtable", default=None, help="Q-table .npy file (required for qlearning)")
     parser.add_argument("--no-safety", action="store_true", help="run without the safety layer")
     parser.add_argument("--out", required=True, help="path of the per-episode CSV")
+    parser.add_argument("--override-counts-out", default=None,
+                        help="optional CSV path for separate min-green and max-green override counts")
     return parser
 
 
@@ -137,6 +140,7 @@ def main(argv=None) -> int:
         parser.error(str(err))
 
     rows = []
+    override_rows = []
     for controller in controllers:
         for scenario in scenarios:
             for seed in seeds:
@@ -147,11 +151,20 @@ def main(argv=None) -> int:
                 row.update({key: result.metrics[key] for key in METRIC_KEYS})
                 row["safety_overrides"] = result.safety_overrides
                 rows.append(row)
+                override_rows.append({
+                    "controller": controller.name,
+                    "scenario": scenario,
+                    "seed": seed,
+                    "blocked_switches": safety.blocked_switches if safety is not None else 0,
+                    "forced_switches": safety.forced_switches if safety is not None else 0,
+                })
 
     out = Path(args.out)
     summary = summarise(rows)
     write_csv(out, rows, CSV_COLUMNS)
     write_csv(summary_path(out), summary, SUMMARY_COLUMNS)
+    if args.override_counts_out:
+        write_csv(args.override_counts_out, override_rows, OVERRIDE_COUNT_COLUMNS)
 
     print_table(summary)
     print(f"\nWrote {len(rows)} episodes to {out} and the summary to {summary_path(out)}")

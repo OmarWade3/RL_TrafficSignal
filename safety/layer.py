@@ -14,13 +14,21 @@ class SafetyLayer:
             raise ValueError("limits must satisfy 0 <= min_green < max_green")
         self.min_green = min_green
         self.max_green = max_green
+        self.blocked_switches = 0
+        self.forced_switches = 0
 
     def filter(self, state: State, action: int) -> tuple[int, str | None]:
-        """Return (final_action, reason). reason is None when nothing was changed."""
+        """Return (final_action, reason), counting blocked and forced decisions separately.
+
+        A non-None reason means this decision was overridden. Counters are for the
+        lifetime of this layer instance; callers use one instance per episode.
+        """
         if action not in (0, 1):
             raise ValueError(f"action must be 0 or 1, got {action!r}")
         if action == 1 and state.phase_time < self.min_green:
+            self.blocked_switches += 1
             return 0, f"min_green: switch blocked, phase_time {state.phase_time} < {self.min_green}"
         if action == 0 and state.phase_time >= self.max_green:
+            self.forced_switches += 1
             return 1, f"max_green: switch forced, phase_time {state.phase_time} >= {self.max_green}"
         return int(action), None

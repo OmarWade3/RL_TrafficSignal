@@ -1,0 +1,2 @@
+controller,scenario,n_seeds,avg_wait_mean,avg_wait_std,max_wait_mean,max_wait_std,max_wait_N_mean,max_wait_N_std,max_wait_S_mean,max_wait_S_std,max_wait_E_mean,max_wait_E_std,max_wait_W_mean,max_wait_W_std,throughput_mean,throughput_std,switches_mean,switches_std,dropped_mean,dropped_std,arrived_mean,arrived_std,safety_overrides_mean,safety_overrides_std
+qlearning,normal,10,6.9539,0.1518,47.3,4.99,18.2,5.0509,18.4,3.6271,44.2,7.1461,42.4,5.1467,1398.5,33.8633,265.9,5.3009,0.0,0.0,1401.4,34.0301,267.5,5.3177
