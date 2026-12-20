@@ -1,0 +1,11 @@
+controller,scenario,seed,blocked_switches,forced_switches
+qlearning,normal,2000,361,0
+qlearning,normal,2001,361,0
+qlearning,normal,2002,361,0
+qlearning,normal,2003,361,0
+qlearning,normal,2004,361,0
+qlearning,normal,2005,361,0
+qlearning,normal,2006,361,0
+qlearning,normal,2007,361,0
+qlearning,normal,2008,361,0
+qlearning,normal,2009,361,0
