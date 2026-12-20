@@ -11,4 +11,5 @@ Reference: issue number, PR number or commit hash.
 | 2026-12-19 | code | a8e60b0 | Trained Q-learning and generated the Q-table, training outputs, and evaluation results |
 | 2026-12-19 | test | 40a1a05 | Ran the full unit and integration test suites for the proof-of-concept results |
 | 2026-12-21 | code | 246fe2f | Added separate min-green blocked and max-green forced switch counters |
+| 2026-12-21 | test | 246fe2f | Added and ran tests for per-episode override counter consistency |
 | 2026-12-21 | code | da86273 | Trained three v0.2 agents and generated multi-scenario comparison results |
